@@ -1,6 +1,6 @@
 # bobikA5
 
-bobikA5 (formerly **hacktiv8**, formerly **A5_Bypass_OSS**) is an open-source research
+bobikA5  is an open-source research
 project focused on analyzing and experimenting with the iOS activation process. It
 provides a one-click cross-platform solution for bypassing activation on legacy iOS
 devices without the need of pwning DFU.
@@ -22,10 +22,7 @@ The authors and contributors take no responsibility for any misuse or damage cau
 - iOS 4.0 - 8.4.1, jailbroken
 
 ## Credits
-- [pkkf5673](https://github.com/bablaerrr)
-- [bl_sbx](https://github.com/hanakim3945/bl_sbx)
-- [pymobiledevice3](https://github.com/doronz88/pymobiledevice3)
-- Original project: **hacktiv8** / **A5_Bypass_OSS** by overcast302
+- Original project: **hacktiv8** / **A5_Bypass_OSS** by https://github.com/overcast302
 
 ## License
 
