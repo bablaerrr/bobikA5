@@ -52,6 +52,9 @@ jobs:
         codesign --force --deep --sign - "${{ matrix.file_name }}.app"
         create-dmg --volname "bobikA5" --window-pos 200 120 --window-size 600 300 --icon-size 100 --text-size 12 --hide-extension "${{ matrix.file_name }}.app" --app-drop-link 450 140 --icon "${{ matrix.file_name }}.app" 150 140 "${{ matrix.file_name }}.dmg" "${{ matrix.file_name }}.app"
 
+    - name: Include License
+      run: cp LICENSE dist/LICENSE.txt
+
     - name: Upload Artifacts
       uses: actions/upload-artifact@v6
       with:
@@ -60,3 +63,4 @@ jobs:
           dist/*.dmg
           dist/*.exe
           dist/${{ matrix.file_name }}
+          dist/LICENSE.txt
